@@ -1,14 +1,14 @@
 {
   "main": {
     "x86_64-linux": {
-      "version": "6.7.9",
-      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.9/Linux_x86_64/waterfox-6.7.9.tar.bz2",
-      "sha256": "sha256-/Ex9spbns+N8FbZHYh6OPA40KvEp3yCQ7U3Sp8cyHY8="
+      "version": "6.7.10",
+      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.10/Linux_x86_64/waterfox-6.7.10.tar.bz2",
+      "sha256": "sha256-/4TJe+iY3fTHs4CNl47jy+4G7re/MnQ1UC8KdfFSo4w="
     },
     "aarch64-darwin": {
-      "version": "6.7.9",
-      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.9/Darwin_x86_64-aarch64/Waterfox%206.7.9.dmg",
-      "sha256": "sha256-c694f05892344947bd913ecc659ca2144292aff5f5db019dc6e3ebf0add76952"
+      "version": "6.7.10",
+      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.10/Darwin_x86_64-aarch64/Waterfox%206.7.10.dmg",
+      "sha256": "sha256-82c5cedbbd8903eb8575567468bc3b946a5383bef42b8d2384d39e609a9ba649"
     }
   }
 }
